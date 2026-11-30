@@ -48,9 +48,9 @@ Key design improvements include:
 
 ## Project Files
 
-- [Cybersecurity Risk Assessment](Cybersecurity-Risk-Assessment.pdf) — Complete written assessment, identified vulnerabilities, and proposed mitigation strategies.
-- [Proposed Network Architecture](Proposed-Network-Architecture.png) — Visual representation of the redesigned network.
-- [Editable Network Diagram](Proposed-Network-Architecture.drawio) — Original Draw.io design file.
+- [Cybersecurity Risk Assessment] — Complete written assessment, identified vulnerabilities, and proposed mitigation strategies.
+- [Proposed Network Architecture] — Visual representation of the redesigned network.
+- [Editable Network Diagram] — Original Draw.io design file.
 
 ## Project Context
 
